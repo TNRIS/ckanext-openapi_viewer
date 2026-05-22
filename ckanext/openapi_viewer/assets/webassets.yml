@@ -11,7 +11,7 @@ openapi_viewer-js:
 
 
 openapi_viewer-css:
-  filters: cssrewrite
+  filters: cssmin
   output: ckanext-openapi_viewer/%(version)s-openapi_viewer.css
   contents:
     - css/swagger-ui.css
